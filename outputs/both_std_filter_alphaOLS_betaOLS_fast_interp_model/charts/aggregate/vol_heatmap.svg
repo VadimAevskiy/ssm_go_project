@@ -1,0 +1,678 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="722" height="1976" font-family="Arial,sans-serif">
+<rect width="722" height="1976" fill="white"/>
+<text x="361" y="18" font-size="12" font-weight="bold" text-anchor="middle">Volatility Heatmap — as of 2025-11-30</text>
+<text x="358" y="32" font-size="10" font-weight="bold" text-anchor="middle">WEEKLY (√52)</text>
+<text x="594" y="32" font-size="10" font-weight="bold" text-anchor="middle">DAILY (√252)</text>
+<text x="286" y="50" font-size="8" text-anchor="middle">r* SSM</text>
+<text x="522" y="50" font-size="8" text-anchor="middle">r* SSM</text>
+<text x="358" y="50" font-size="8" text-anchor="middle">Market</text>
+<text x="594" y="50" font-size="8" text-anchor="middle">Market</text>
+<text x="430" y="50" font-size="8" text-anchor="middle">Proxy</text>
+<text x="666" y="50" font-size="8" text-anchor="middle">Proxy</text>
+<text x="3" y="70" font-size="7" dominant-baseline="middle">AUD | Debt - Mezzanine - AUD</text>
+<rect x="250" y="60" width="72" height="20" fill="rgb(230,247,226)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="70" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">5.5%</text>
+<rect x="322" y="60" width="72" height="20" fill="rgb(188,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="70" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="60" width="72" height="20" fill="rgb(225,246,221)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="70" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">6.7%</text>
+<rect x="486" y="60" width="72" height="20" fill="rgb(230,247,226)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="70" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">5.5%</text>
+<rect x="558" y="60" width="72" height="20" fill="rgb(189,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="70" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.6%</text>
+<rect x="630" y="60" width="72" height="20" fill="rgb(225,246,220)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="70" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">6.7%</text>
+<text x="3" y="90" font-size="7" dominant-baseline="middle">AUD | Debt - Senior - AUD</text>
+<rect x="250" y="80" width="72" height="20" fill="rgb(231,248,227)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="90" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">5.3%</text>
+<rect x="322" y="80" width="72" height="20" fill="rgb(225,246,221)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="90" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">6.7%</text>
+<rect x="394" y="80" width="72" height="20" fill="rgb(238,250,236)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="90" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.6%</text>
+<rect x="486" y="80" width="72" height="20" fill="rgb(235,249,232)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="90" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.5%</text>
+<rect x="558" y="80" width="72" height="20" fill="rgb(225,246,220)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="90" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">6.7%</text>
+<rect x="630" y="80" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="90" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.0%</text>
+<text x="3" y="110" font-size="7" dominant-baseline="middle">CHF | Debt - Mezzanine - CHF</text>
+<rect x="250" y="100" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.1%</text>
+<rect x="322" y="100" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="100" width="72" height="20" fill="rgb(234,249,231)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.5%</text>
+<rect x="486" y="100" width="72" height="20" fill="rgb(240,250,238)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.3%</text>
+<rect x="558" y="100" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="100" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<text x="3" y="130" font-size="7" dominant-baseline="middle">CHF | Debt - Senior - CHF</text>
+<rect x="250" y="120" width="72" height="20" fill="rgb(248,253,247)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">1.5%</text>
+<rect x="322" y="120" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="120" width="72" height="20" fill="rgb(238,250,236)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.6%</text>
+<rect x="486" y="120" width="72" height="20" fill="rgb(247,252,246)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">1.6%</text>
+<rect x="558" y="120" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="120" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.0%</text>
+<text x="3" y="150" font-size="7" dominant-baseline="middle">EUR | Debt - Mezzanine - EUR</text>
+<rect x="250" y="140" width="72" height="20" fill="rgb(240,250,238)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.2%</text>
+<rect x="322" y="140" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="140" width="72" height="20" fill="rgb(234,249,231)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.5%</text>
+<rect x="486" y="140" width="72" height="20" fill="rgb(239,250,237)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.4%</text>
+<rect x="558" y="140" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="140" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<text x="3" y="170" font-size="7" dominant-baseline="middle">EUR | Debt - Senior - EUR</text>
+<rect x="250" y="160" width="72" height="20" fill="rgb(210,242,204)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">9.9%</text>
+<rect x="322" y="160" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="160" width="72" height="20" fill="rgb(238,250,236)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.6%</text>
+<rect x="486" y="160" width="72" height="20" fill="rgb(218,244,212)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.3%</text>
+<rect x="558" y="160" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="160" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.0%</text>
+<text x="3" y="190" font-size="7" dominant-baseline="middle">GBP | Debt - Mezzanine - GBP</text>
+<rect x="250" y="180" width="72" height="20" fill="rgb(239,250,237)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.4%</text>
+<rect x="322" y="180" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="180" width="72" height="20" fill="rgb(234,249,231)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.5%</text>
+<rect x="486" y="180" width="72" height="20" fill="rgb(239,250,236)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.6%</text>
+<rect x="558" y="180" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="180" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<text x="3" y="210" font-size="7" dominant-baseline="middle">GBP | Debt - Senior - GBP</text>
+<rect x="250" y="200" width="72" height="20" fill="rgb(211,242,205)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">9.8%</text>
+<rect x="322" y="200" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="200" width="72" height="20" fill="rgb(238,250,236)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.6%</text>
+<rect x="486" y="200" width="72" height="20" fill="rgb(218,244,213)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.2%</text>
+<rect x="558" y="200" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="200" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.0%</text>
+<text x="3" y="230" font-size="7" dominant-baseline="middle">SEK | Debt - Mezzanine - SEK</text>
+<rect x="250" y="220" width="72" height="20" fill="rgb(231,248,228)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">5.2%</text>
+<rect x="322" y="220" width="72" height="20" fill="rgb(167,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="394" y="220" width="72" height="20" fill="rgb(234,249,231)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.5%</text>
+<rect x="486" y="220" width="72" height="20" fill="rgb(231,248,228)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">5.2%</text>
+<rect x="558" y="220" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<rect x="630" y="220" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<text x="3" y="250" font-size="7" dominant-baseline="middle">SEK | Debt - Senior - SEK</text>
+<rect x="250" y="240" width="72" height="20" fill="rgb(228,247,224)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">6.0%</text>
+<rect x="322" y="240" width="72" height="20" fill="rgb(167,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="394" y="240" width="72" height="20" fill="rgb(238,250,236)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.6%</text>
+<rect x="486" y="240" width="72" height="20" fill="rgb(228,247,224)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">6.0%</text>
+<rect x="558" y="240" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<rect x="630" y="240" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.0%</text>
+<text x="3" y="270" font-size="7" dominant-baseline="middle">USD | Debt - Mezzanine - USD</text>
+<rect x="250" y="260" width="72" height="20" fill="rgb(235,249,233)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.3%</text>
+<rect x="322" y="260" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="260" width="72" height="20" fill="rgb(179,233,168)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.0%</text>
+<rect x="486" y="260" width="72" height="20" fill="rgb(235,249,232)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.4%</text>
+<rect x="558" y="260" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="260" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.7%</text>
+<text x="3" y="290" font-size="7" dominant-baseline="middle">USD | Debt - Senior - USD</text>
+<rect x="250" y="280" width="72" height="20" fill="rgb(218,244,213)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.2%</text>
+<rect x="322" y="280" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.7%</text>
+<rect x="394" y="280" width="72" height="20" fill="rgb(239,250,237)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.4%</text>
+<rect x="486" y="280" width="72" height="20" fill="rgb(221,245,216)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">7.5%</text>
+<rect x="558" y="280" width="72" height="20" fill="rgb(233,248,230)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">4.9%</text>
+<rect x="630" y="280" width="72" height="20" fill="rgb(241,251,239)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">3.1%</text>
+<text x="3" y="310" font-size="7" dominant-baseline="middle">AUD | Eq - Buyout + Expansion - AUD</text>
+<rect x="250" y="300" width="72" height="20" fill="rgb(180,233,170)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.7%</text>
+<rect x="322" y="300" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="300" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.3%</text>
+<rect x="486" y="300" width="72" height="20" fill="rgb(181,233,170)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.6%</text>
+<rect x="558" y="300" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="300" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<text x="3" y="330" font-size="7" dominant-baseline="middle">AUD | Venture Capital - AUD</text>
+<rect x="250" y="320" width="72" height="20" fill="rgb(180,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<rect x="322" y="320" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="320" width="72" height="20" fill="rgb(163,228,150)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">20.4%</text>
+<rect x="486" y="320" width="72" height="20" fill="rgb(179,233,168)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.9%</text>
+<rect x="558" y="320" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="320" width="72" height="20" fill="rgb(163,228,150)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">20.5%</text>
+<text x="3" y="350" font-size="7" dominant-baseline="middle">CHF | Eq - Buyout + Expansion - CHF</text>
+<rect x="250" y="340" width="72" height="20" fill="rgb(189,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.6%</text>
+<rect x="322" y="340" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="340" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.7%</text>
+<rect x="486" y="340" width="72" height="20" fill="rgb(194,237,185)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.6%</text>
+<rect x="558" y="340" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="340" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.2%</text>
+<text x="3" y="370" font-size="7" dominant-baseline="middle">CHF | Venture Capital - CHF</text>
+<rect x="250" y="360" width="72" height="20" fill="rgb(161,228,147)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">21.0%</text>
+<rect x="322" y="360" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="360" width="72" height="20" fill="rgb(103,211,82)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">33.9%</text>
+<rect x="486" y="360" width="72" height="20" fill="rgb(157,227,143)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">21.8%</text>
+<rect x="558" y="360" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="360" width="72" height="20" fill="rgb(95,209,73)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">35.7%</text>
+<text x="3" y="390" font-size="7" dominant-baseline="middle">EUR | Eq - Buyout + Expansion - EUR</text>
+<rect x="250" y="380" width="72" height="20" fill="rgb(189,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.7%</text>
+<rect x="322" y="380" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="380" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.7%</text>
+<rect x="486" y="380" width="72" height="20" fill="rgb(193,237,185)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="558" y="380" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="380" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.2%</text>
+<text x="3" y="410" font-size="7" dominant-baseline="middle">EUR | Venture Capital - EUR</text>
+<rect x="250" y="400" width="72" height="20" fill="rgb(161,228,147)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">21.0%</text>
+<rect x="322" y="400" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="400" width="72" height="20" fill="rgb(103,211,82)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">33.9%</text>
+<rect x="486" y="400" width="72" height="20" fill="rgb(157,227,143)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">21.8%</text>
+<rect x="558" y="400" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="400" width="72" height="20" fill="rgb(95,209,73)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">35.7%</text>
+<text x="3" y="430" font-size="7" dominant-baseline="middle">GBP | Eq - Buyout + Expansion - GBP</text>
+<rect x="250" y="420" width="72" height="20" fill="rgb(177,232,166)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.3%</text>
+<rect x="322" y="420" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="420" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<rect x="486" y="420" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.0%</text>
+<rect x="558" y="420" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="420" width="72" height="20" fill="rgb(174,231,162)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">18.1%</text>
+<text x="3" y="450" font-size="7" dominant-baseline="middle">GBP | Venture Capital - GBP</text>
+<rect x="250" y="440" width="72" height="20" fill="rgb(177,232,166)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.4%</text>
+<rect x="322" y="440" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="440" width="72" height="20" fill="rgb(103,211,82)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">33.9%</text>
+<rect x="486" y="440" width="72" height="20" fill="rgb(177,232,166)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.3%</text>
+<rect x="558" y="440" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="440" width="72" height="20" fill="rgb(95,209,73)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">35.7%</text>
+<text x="3" y="470" font-size="7" dominant-baseline="middle">SEK | Eq - Buyout + Expansion - SEK</text>
+<rect x="250" y="460" width="72" height="20" fill="rgb(172,231,160)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">18.5%</text>
+<rect x="322" y="460" width="72" height="20" fill="rgb(188,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="460" width="72" height="20" fill="rgb(167,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="486" y="460" width="72" height="20" fill="rgb(173,231,162)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">18.2%</text>
+<rect x="558" y="460" width="72" height="20" fill="rgb(189,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.6%</text>
+<rect x="630" y="460" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<text x="3" y="490" font-size="7" dominant-baseline="middle">SEK | Venture Capital - SEK</text>
+<rect x="250" y="480" width="72" height="20" fill="rgb(164,229,151)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">20.2%</text>
+<rect x="322" y="480" width="72" height="20" fill="rgb(167,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="394" y="480" width="72" height="20" fill="rgb(103,211,82)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">33.9%</text>
+<rect x="486" y="480" width="72" height="20" fill="rgb(162,228,148)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">20.8%</text>
+<rect x="558" y="480" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<rect x="630" y="480" width="72" height="20" fill="rgb(95,209,73)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">35.7%</text>
+<text x="3" y="510" font-size="7" dominant-baseline="middle">USD | Eq - Buyout + Expansion - USD</text>
+<rect x="250" y="500" width="72" height="20" fill="rgb(166,229,153)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.9%</text>
+<rect x="322" y="500" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="500" width="72" height="20" fill="rgb(157,227,143)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">21.9%</text>
+<rect x="486" y="500" width="72" height="20" fill="rgb(166,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="558" y="500" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="500" width="72" height="20" fill="rgb(159,227,146)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">21.4%</text>
+<text x="3" y="530" font-size="7" dominant-baseline="middle">USD | Venture Capital - USD</text>
+<rect x="250" y="520" width="72" height="20" fill="rgb(153,225,138)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">22.8%</text>
+<rect x="322" y="520" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="520" width="72" height="20" fill="rgb(123,217,105)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">29.4%</text>
+<rect x="486" y="520" width="72" height="20" fill="rgb(156,226,142)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">22.1%</text>
+<rect x="558" y="520" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="520" width="72" height="20" fill="rgb(134,220,117)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">27.0%</text>
+<text x="3" y="550" font-size="7" dominant-baseline="middle">AUD | Infrastructure - AUD</text>
+<rect x="250" y="540" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="322" y="540" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="540" width="72" height="20" fill="rgb(178,233,167)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.2%</text>
+<rect x="486" y="540" width="72" height="20" fill="rgb(190,236,181)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.5%</text>
+<rect x="558" y="540" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="540" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<text x="3" y="570" font-size="7" dominant-baseline="middle">AUD | Timber - AUD</text>
+<rect x="250" y="560" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="322" y="560" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="560" width="72" height="20" fill="rgb(179,233,168)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.9%</text>
+<rect x="486" y="560" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="558" y="560" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="560" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<text x="3" y="590" font-size="7" dominant-baseline="middle">CHF | Infrastructure - CHF</text>
+<rect x="250" y="580" width="72" height="20" fill="rgb(201,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.0%</text>
+<rect x="322" y="580" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="580" width="72" height="20" fill="rgb(198,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="486" y="580" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<rect x="558" y="580" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="580" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.2%</text>
+<text x="3" y="610" font-size="7" dominant-baseline="middle">CHF | Timber - CHF</text>
+<rect x="250" y="600" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="322" y="600" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="600" width="72" height="20" fill="rgb(179,233,168)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.9%</text>
+<rect x="486" y="600" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.9%</text>
+<rect x="558" y="600" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="600" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<text x="3" y="630" font-size="7" dominant-baseline="middle">EUR | Infrastructure - EUR</text>
+<rect x="250" y="620" width="72" height="20" fill="rgb(201,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.0%</text>
+<rect x="322" y="620" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="620" width="72" height="20" fill="rgb(198,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="486" y="620" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.4%</text>
+<rect x="558" y="620" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="620" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.2%</text>
+<text x="3" y="650" font-size="7" dominant-baseline="middle">EUR | Timber - EUR</text>
+<rect x="250" y="640" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="322" y="640" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="640" width="72" height="20" fill="rgb(179,233,168)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.9%</text>
+<rect x="486" y="640" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.9%</text>
+<rect x="558" y="640" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="640" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<text x="3" y="670" font-size="7" dominant-baseline="middle">GBP | Infrastructure - GBP</text>
+<rect x="250" y="660" width="72" height="20" fill="rgb(201,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.9%</text>
+<rect x="322" y="660" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="660" width="72" height="20" fill="rgb(198,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="486" y="660" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.2%</text>
+<rect x="558" y="660" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="660" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.2%</text>
+<text x="3" y="690" font-size="7" dominant-baseline="middle">GBP | Timber - GBP</text>
+<rect x="250" y="680" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.0%</text>
+<rect x="322" y="680" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="680" width="72" height="20" fill="rgb(179,233,168)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.9%</text>
+<rect x="486" y="680" width="72" height="20" fill="rgb(198,238,190)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.7%</text>
+<rect x="558" y="680" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="680" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<text x="3" y="710" font-size="7" dominant-baseline="middle">SEK | Infrastructure - SEK</text>
+<rect x="250" y="700" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.4%</text>
+<rect x="322" y="700" width="72" height="20" fill="rgb(167,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="394" y="700" width="72" height="20" fill="rgb(198,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="486" y="700" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.1%</text>
+<rect x="558" y="700" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<rect x="630" y="700" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.2%</text>
+<text x="3" y="730" font-size="7" dominant-baseline="middle">SEK | Timber - SEK</text>
+<rect x="250" y="720" width="72" height="20" fill="rgb(189,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.6%</text>
+<rect x="322" y="720" width="72" height="20" fill="rgb(167,229,154)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.7%</text>
+<rect x="394" y="720" width="72" height="20" fill="rgb(177,232,165)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.5%</text>
+<rect x="486" y="720" width="72" height="20" fill="rgb(190,236,181)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.4%</text>
+<rect x="558" y="720" width="72" height="20" fill="rgb(168,230,155)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">19.5%</text>
+<rect x="630" y="720" width="72" height="20" fill="rgb(177,232,166)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.4%</text>
+<text x="3" y="750" font-size="7" dominant-baseline="middle">USD | Infrastructure - USD</text>
+<rect x="250" y="740" width="72" height="20" fill="rgb(171,231,159)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">18.8%</text>
+<rect x="322" y="740" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="740" width="72" height="20" fill="rgb(163,228,150)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">20.4%</text>
+<rect x="486" y="740" width="72" height="20" fill="rgb(170,230,158)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">18.8%</text>
+<rect x="558" y="740" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="740" width="72" height="20" fill="rgb(164,229,152)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">20.2%</text>
+<text x="3" y="770" font-size="7" dominant-baseline="middle">USD | Timber - USD</text>
+<rect x="250" y="760" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.7%</text>
+<rect x="322" y="760" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="760" width="72" height="20" fill="rgb(177,232,165)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.5%</text>
+<rect x="486" y="760" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.9%</text>
+<rect x="558" y="760" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="760" width="72" height="20" fill="rgb(177,232,166)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">17.4%</text>
+<text x="3" y="790" font-size="7" dominant-baseline="middle">AUD | Real Estate - All - UK - AUD</text>
+<rect x="250" y="780" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="322" y="780" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="780" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="780" width="72" height="20" fill="rgb(201,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.9%</text>
+<rect x="558" y="780" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="780" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="810" font-size="7" dominant-baseline="middle">AUD | Real Estate - All - USA - AUD</text>
+<rect x="250" y="800" width="72" height="20" fill="rgb(187,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.1%</text>
+<rect x="322" y="800" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="800" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="800" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="558" y="800" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="800" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="830" font-size="7" dominant-baseline="middle">AUD | Real Estate - Ex-Value-Added - A</text>
+<rect x="250" y="820" width="72" height="20" fill="rgb(215,243,209)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.9%</text>
+<rect x="322" y="820" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="820" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.0%</text>
+<rect x="486" y="820" width="72" height="20" fill="rgb(216,243,210)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.7%</text>
+<rect x="558" y="820" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="820" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<text x="3" y="850" font-size="7" dominant-baseline="middle">AUD | Real Estate - Ex-Value-Added - E</text>
+<rect x="250" y="840" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.9%</text>
+<rect x="322" y="840" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="840" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.1%</text>
+<rect x="486" y="840" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="840" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="840" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.8%</text>
+<text x="3" y="870" font-size="7" dominant-baseline="middle">AUD | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="860" width="72" height="20" fill="rgb(197,238,188)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="870" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.9%</text>
+<rect x="322" y="860" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="870" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="860" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="870" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<rect x="486" y="860" width="72" height="20" fill="rgb(200,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="870" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.2%</text>
+<rect x="558" y="860" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="870" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="860" width="72" height="20" fill="rgb(179,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="870" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<text x="3" y="890" font-size="7" dominant-baseline="middle">AUD | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="880" width="72" height="20" fill="rgb(187,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="890" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.0%</text>
+<rect x="322" y="880" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="890" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="880" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="890" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="880" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="890" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.3%</text>
+<rect x="558" y="880" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="890" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="880" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="890" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="910" font-size="7" dominant-baseline="middle">AUD | Real Estate - Value-Added - Euro</text>
+<rect x="250" y="900" width="72" height="20" fill="rgb(198,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="910" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="900" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="910" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="900" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="910" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="900" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="910" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="900" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="910" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="900" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="910" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="930" font-size="7" dominant-baseline="middle">AUD | Real Estate - Value-Added - UK -</text>
+<rect x="250" y="920" width="72" height="20" fill="rgb(201,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="930" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.1%</text>
+<rect x="322" y="920" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="930" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="920" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="930" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="920" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="930" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.5%</text>
+<rect x="558" y="920" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="930" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="920" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="930" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="950" font-size="7" dominant-baseline="middle">AUD | Real Estate - Value-Added - USA </text>
+<rect x="250" y="940" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="950" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.3%</text>
+<rect x="322" y="940" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="950" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="940" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="950" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="486" y="940" width="72" height="20" fill="rgb(190,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="950" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.5%</text>
+<rect x="558" y="940" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="950" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="940" width="72" height="20" fill="rgb(183,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="950" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<text x="3" y="970" font-size="7" dominant-baseline="middle">CHF | Real Estate - All - UK - CHF</text>
+<rect x="250" y="960" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="970" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="322" y="960" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="970" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="960" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="970" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="960" width="72" height="20" fill="rgb(202,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="970" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.8%</text>
+<rect x="558" y="960" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="970" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="960" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="970" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="990" font-size="7" dominant-baseline="middle">CHF | Real Estate - All - USA - CHF</text>
+<rect x="250" y="980" width="72" height="20" fill="rgb(187,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="990" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.2%</text>
+<rect x="322" y="980" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="990" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="980" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="990" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="980" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="990" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="558" y="980" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="990" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="980" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="990" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1010" font-size="7" dominant-baseline="middle">CHF | Real Estate - Ex-Value-Added - A</text>
+<rect x="250" y="1000" width="72" height="20" fill="rgb(215,243,209)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1010" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">9.0%</text>
+<rect x="322" y="1000" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1010" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="1000" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1010" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.0%</text>
+<rect x="486" y="1000" width="72" height="20" fill="rgb(216,243,210)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1010" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.7%</text>
+<rect x="558" y="1000" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1010" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="1000" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1010" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<text x="3" y="1030" font-size="7" dominant-baseline="middle">CHF | Real Estate - Ex-Value-Added - E</text>
+<rect x="250" y="1020" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1030" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="1020" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1030" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1020" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1030" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.1%</text>
+<rect x="486" y="1020" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1030" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="1020" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1030" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1020" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1030" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.8%</text>
+<text x="3" y="1050" font-size="7" dominant-baseline="middle">CHF | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1040" width="72" height="20" fill="rgb(198,238,190)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1050" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.7%</text>
+<rect x="322" y="1040" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1050" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1040" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1050" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<rect x="486" y="1040" width="72" height="20" fill="rgb(202,240,195)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1050" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.7%</text>
+<rect x="558" y="1040" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1050" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1040" width="72" height="20" fill="rgb(179,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1050" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<text x="3" y="1070" font-size="7" dominant-baseline="middle">CHF | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1060" width="72" height="20" fill="rgb(187,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1070" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.0%</text>
+<rect x="322" y="1060" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1070" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1060" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1070" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1060" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1070" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.3%</text>
+<rect x="558" y="1060" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1070" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1060" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1070" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1090" font-size="7" dominant-baseline="middle">CHF | Real Estate - Value-Added - Euro</text>
+<rect x="250" y="1080" width="72" height="20" fill="rgb(198,238,190)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1090" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.7%</text>
+<rect x="322" y="1080" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1090" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1080" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1090" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1080" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1090" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="1080" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1090" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1080" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1090" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1110" font-size="7" dominant-baseline="middle">CHF | Real Estate - Value-Added - UK -</text>
+<rect x="250" y="1100" width="72" height="20" fill="rgb(201,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.1%</text>
+<rect x="322" y="1100" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1100" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1100" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.4%</text>
+<rect x="558" y="1100" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1100" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1110" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1130" font-size="7" dominant-baseline="middle">CHF | Real Estate - Value-Added - USA </text>
+<rect x="250" y="1120" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.3%</text>
+<rect x="322" y="1120" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1120" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="486" y="1120" width="72" height="20" fill="rgb(190,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.5%</text>
+<rect x="558" y="1120" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1120" width="72" height="20" fill="rgb(183,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1130" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<text x="3" y="1150" font-size="7" dominant-baseline="middle">EUR | Real Estate - All - UK - EUR</text>
+<rect x="250" y="1140" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="322" y="1140" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1140" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1140" width="72" height="20" fill="rgb(201,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.9%</text>
+<rect x="558" y="1140" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1140" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1150" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1170" font-size="7" dominant-baseline="middle">EUR | Real Estate - All - USA - EUR</text>
+<rect x="250" y="1160" width="72" height="20" fill="rgb(187,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.1%</text>
+<rect x="322" y="1160" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1160" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1160" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="558" y="1160" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1160" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1170" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1190" font-size="7" dominant-baseline="middle">EUR | Real Estate - Ex-Value-Added - A</text>
+<rect x="250" y="1180" width="72" height="20" fill="rgb(215,243,209)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.9%</text>
+<rect x="322" y="1180" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="1180" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.0%</text>
+<rect x="486" y="1180" width="72" height="20" fill="rgb(216,243,210)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.7%</text>
+<rect x="558" y="1180" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="1180" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1190" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<text x="3" y="1210" font-size="7" dominant-baseline="middle">EUR | Real Estate - Ex-Value-Added - E</text>
+<rect x="250" y="1200" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.9%</text>
+<rect x="322" y="1200" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1200" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.1%</text>
+<rect x="486" y="1200" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="558" y="1200" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1200" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1210" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.8%</text>
+<text x="3" y="1230" font-size="7" dominant-baseline="middle">EUR | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1220" width="72" height="20" fill="rgb(197,238,188)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.0%</text>
+<rect x="322" y="1220" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1220" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<rect x="486" y="1220" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.2%</text>
+<rect x="558" y="1220" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1220" width="72" height="20" fill="rgb(179,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1230" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<text x="3" y="1250" font-size="7" dominant-baseline="middle">EUR | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1240" width="72" height="20" fill="rgb(188,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.0%</text>
+<rect x="322" y="1240" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1240" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1240" width="72" height="20" fill="rgb(186,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.3%</text>
+<rect x="558" y="1240" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1240" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1250" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1270" font-size="7" dominant-baseline="middle">EUR | Real Estate - Value-Added - Euro</text>
+<rect x="250" y="1260" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="1260" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1260" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1260" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="1260" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1260" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1270" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1290" font-size="7" dominant-baseline="middle">EUR | Real Estate - Value-Added - UK -</text>
+<rect x="250" y="1280" width="72" height="20" fill="rgb(200,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.1%</text>
+<rect x="322" y="1280" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1280" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1280" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.5%</text>
+<rect x="558" y="1280" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1280" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1290" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1310" font-size="7" dominant-baseline="middle">EUR | Real Estate - Value-Added - USA </text>
+<rect x="250" y="1300" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.3%</text>
+<rect x="322" y="1300" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1300" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="486" y="1300" width="72" height="20" fill="rgb(190,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.5%</text>
+<rect x="558" y="1300" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1300" width="72" height="20" fill="rgb(183,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1310" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<text x="3" y="1330" font-size="7" dominant-baseline="middle">GBP | Real Estate - All - UK - GBP</text>
+<rect x="250" y="1320" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="322" y="1320" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1320" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1320" width="72" height="20" fill="rgb(201,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.0%</text>
+<rect x="558" y="1320" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1320" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1330" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1350" font-size="7" dominant-baseline="middle">GBP | Real Estate - All - USA - GBP</text>
+<rect x="250" y="1340" width="72" height="20" fill="rgb(187,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.1%</text>
+<rect x="322" y="1340" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1340" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1340" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="558" y="1340" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1340" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1350" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1370" font-size="7" dominant-baseline="middle">GBP | Real Estate - Ex-Value-Added - A</text>
+<rect x="250" y="1360" width="72" height="20" fill="rgb(215,243,209)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">9.0%</text>
+<rect x="322" y="1360" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="1360" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.0%</text>
+<rect x="486" y="1360" width="72" height="20" fill="rgb(216,243,210)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.7%</text>
+<rect x="558" y="1360" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="1360" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1370" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<text x="3" y="1390" font-size="7" dominant-baseline="middle">GBP | Real Estate - Ex-Value-Added - E</text>
+<rect x="250" y="1380" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.9%</text>
+<rect x="322" y="1380" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1380" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.1%</text>
+<rect x="486" y="1380" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="558" y="1380" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1380" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1390" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.8%</text>
+<text x="3" y="1410" font-size="7" dominant-baseline="middle">GBP | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1400" width="72" height="20" fill="rgb(196,238,188)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.0%</text>
+<rect x="322" y="1400" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1400" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<rect x="486" y="1400" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.3%</text>
+<rect x="558" y="1400" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1400" width="72" height="20" fill="rgb(179,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1410" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<text x="3" y="1430" font-size="7" dominant-baseline="middle">GBP | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1420" width="72" height="20" fill="rgb(188,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.0%</text>
+<rect x="322" y="1420" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1420" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1420" width="72" height="20" fill="rgb(186,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.3%</text>
+<rect x="558" y="1420" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1420" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1430" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1450" font-size="7" dominant-baseline="middle">GBP | Real Estate - Value-Added - Euro</text>
+<rect x="250" y="1440" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="1440" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1440" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1440" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="558" y="1440" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1440" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1450" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1470" font-size="7" dominant-baseline="middle">GBP | Real Estate - Value-Added - UK -</text>
+<rect x="250" y="1460" width="72" height="20" fill="rgb(200,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.1%</text>
+<rect x="322" y="1460" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1460" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1460" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.5%</text>
+<rect x="558" y="1460" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1460" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1470" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1490" font-size="7" dominant-baseline="middle">GBP | Real Estate - Value-Added - USA </text>
+<rect x="250" y="1480" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.3%</text>
+<rect x="322" y="1480" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1480" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="486" y="1480" width="72" height="20" fill="rgb(190,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.5%</text>
+<rect x="558" y="1480" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1480" width="72" height="20" fill="rgb(183,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1490" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<text x="3" y="1510" font-size="7" dominant-baseline="middle">SEK | Real Estate - All - UK - SEK</text>
+<rect x="250" y="1500" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="322" y="1500" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1500" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1500" width="72" height="20" fill="rgb(201,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.0%</text>
+<rect x="558" y="1500" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1500" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1510" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1530" font-size="7" dominant-baseline="middle">SEK | Real Estate - All - USA - SEK</text>
+<rect x="250" y="1520" width="72" height="20" fill="rgb(187,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.1%</text>
+<rect x="322" y="1520" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1520" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1520" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="558" y="1520" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1520" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1530" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1550" font-size="7" dominant-baseline="middle">SEK | Real Estate - Ex-Value-Added - A</text>
+<rect x="250" y="1540" width="72" height="20" fill="rgb(215,243,209)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">9.0%</text>
+<rect x="322" y="1540" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="1540" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.0%</text>
+<rect x="486" y="1540" width="72" height="20" fill="rgb(216,243,210)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.7%</text>
+<rect x="558" y="1540" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="1540" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1550" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<text x="3" y="1570" font-size="7" dominant-baseline="middle">SEK | Real Estate - Ex-Value-Added - E</text>
+<rect x="250" y="1560" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.9%</text>
+<rect x="322" y="1560" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1560" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.1%</text>
+<rect x="486" y="1560" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="558" y="1560" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1560" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1570" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.8%</text>
+<text x="3" y="1590" font-size="7" dominant-baseline="middle">SEK | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1580" width="72" height="20" fill="rgb(196,238,188)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.1%</text>
+<rect x="322" y="1580" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1580" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<rect x="486" y="1580" width="72" height="20" fill="rgb(200,239,192)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.3%</text>
+<rect x="558" y="1580" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1580" width="72" height="20" fill="rgb(179,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1590" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<text x="3" y="1610" font-size="7" dominant-baseline="middle">SEK | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1600" width="72" height="20" fill="rgb(188,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.0%</text>
+<rect x="322" y="1600" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1600" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1600" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.3%</text>
+<rect x="558" y="1600" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1600" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1610" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1630" font-size="7" dominant-baseline="middle">SEK | Real Estate - Value-Added - Euro</text>
+<rect x="250" y="1620" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="1620" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1620" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1620" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.5%</text>
+<rect x="558" y="1620" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1620" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1630" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1650" font-size="7" dominant-baseline="middle">SEK | Real Estate - Value-Added - UK -</text>
+<rect x="250" y="1640" width="72" height="20" fill="rgb(200,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.1%</text>
+<rect x="322" y="1640" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1640" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1640" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.5%</text>
+<rect x="558" y="1640" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1640" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1650" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1670" font-size="7" dominant-baseline="middle">SEK | Real Estate - Value-Added - USA </text>
+<rect x="250" y="1660" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.3%</text>
+<rect x="322" y="1660" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1660" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="486" y="1660" width="72" height="20" fill="rgb(190,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.5%</text>
+<rect x="558" y="1660" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1660" width="72" height="20" fill="rgb(183,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1670" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<text x="3" y="1690" font-size="7" dominant-baseline="middle">USD | Real Estate - All - UK - USD</text>
+<rect x="250" y="1680" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="322" y="1680" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1680" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1680" width="72" height="20" fill="rgb(201,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.9%</text>
+<rect x="558" y="1680" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1680" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1690" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1710" font-size="7" dominant-baseline="middle">USD | Real Estate - All - USA - USD</text>
+<rect x="250" y="1700" width="72" height="20" fill="rgb(187,235,177)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.2%</text>
+<rect x="322" y="1700" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1700" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1700" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="558" y="1700" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1700" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1710" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1730" font-size="7" dominant-baseline="middle">USD | Real Estate - Ex-Value-Added - A</text>
+<rect x="250" y="1720" width="72" height="20" fill="rgb(215,243,209)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">9.0%</text>
+<rect x="322" y="1720" width="72" height="20" fill="rgb(181,234,171)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.4%</text>
+<rect x="394" y="1720" width="72" height="20" fill="rgb(205,240,198)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.0%</text>
+<rect x="486" y="1720" width="72" height="20" fill="rgb(216,243,210)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">8.7%</text>
+<rect x="558" y="1720" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="630" y="1720" width="72" height="20" fill="rgb(204,240,197)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1730" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.3%</text>
+<text x="3" y="1750" font-size="7" dominant-baseline="middle">USD | Real Estate - Ex-Value-Added - E</text>
+<rect x="250" y="1740" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.9%</text>
+<rect x="322" y="1740" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1740" width="72" height="20" fill="rgb(192,237,183)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.1%</text>
+<rect x="486" y="1740" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="1740" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1740" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1750" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.8%</text>
+<text x="3" y="1770" font-size="7" dominant-baseline="middle">USD | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1760" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="1760" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1760" width="72" height="20" fill="rgb(184,234,174)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.8%</text>
+<rect x="486" y="1760" width="72" height="20" fill="rgb(201,239,194)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.9%</text>
+<rect x="558" y="1760" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1760" width="72" height="20" fill="rgb(179,233,169)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1770" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.8%</text>
+<text x="3" y="1790" font-size="7" dominant-baseline="middle">USD | Real Estate - Ex-Value-Added - U</text>
+<rect x="250" y="1780" width="72" height="20" fill="rgb(187,235,178)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.1%</text>
+<rect x="322" y="1780" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1780" width="72" height="20" fill="rgb(185,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.5%</text>
+<rect x="486" y="1780" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.3%</text>
+<rect x="558" y="1780" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1780" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1790" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<text x="3" y="1810" font-size="7" dominant-baseline="middle">USD | Real Estate - Value-Added - Euro</text>
+<rect x="250" y="1800" width="72" height="20" fill="rgb(197,238,189)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.8%</text>
+<rect x="322" y="1800" width="72" height="20" fill="rgb(185,235,175)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.6%</text>
+<rect x="394" y="1800" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1800" width="72" height="20" fill="rgb(199,239,191)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.4%</text>
+<rect x="558" y="1800" width="72" height="20" fill="rgb(189,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.8%</text>
+<rect x="630" y="1800" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1810" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1830" font-size="7" dominant-baseline="middle">USD | Real Estate - Value-Added - UK -</text>
+<rect x="250" y="1820" width="72" height="20" fill="rgb(200,239,193)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">12.1%</text>
+<rect x="322" y="1820" width="72" height="20" fill="rgb(188,236,179)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.9%</text>
+<rect x="394" y="1820" width="72" height="20" fill="rgb(193,237,184)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.7%</text>
+<rect x="486" y="1820" width="72" height="20" fill="rgb(203,240,196)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">11.5%</text>
+<rect x="558" y="1820" width="72" height="20" fill="rgb(194,237,186)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.5%</text>
+<rect x="630" y="1820" width="72" height="20" fill="rgb(195,238,187)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1830" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">13.3%</text>
+<text x="3" y="1850" font-size="7" dominant-baseline="middle">USD | Real Estate - Value-Added - USA </text>
+<rect x="250" y="1840" width="72" height="20" fill="rgb(191,236,182)" stroke="#ddd" stroke-width="0.5"/><text x="286" y="1850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.3%</text>
+<rect x="322" y="1840" width="72" height="20" fill="rgb(183,234,173)" stroke="#ddd" stroke-width="0.5"/><text x="358" y="1850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<rect x="394" y="1840" width="72" height="20" fill="rgb(186,235,176)" stroke="#ddd" stroke-width="0.5"/><text x="430" y="1850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">15.4%</text>
+<rect x="486" y="1840" width="72" height="20" fill="rgb(189,236,180)" stroke="#ddd" stroke-width="0.5"/><text x="522" y="1850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">14.6%</text>
+<rect x="558" y="1840" width="72" height="20" fill="rgb(182,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="594" y="1850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.2%</text>
+<rect x="630" y="1840" width="72" height="20" fill="rgb(183,234,172)" stroke="#ddd" stroke-width="0.5"/><text x="666" y="1850" font-size="8" text-anchor="middle" dominant-baseline="middle" fill="#000">16.1%</text>
+<line x1="250" y1="1864" x2="702" y2="1864" stroke="#333" stroke-width="1.5"/>
+<text x="3" y="1876" font-size="7" font-weight="bold" dominant-baseline="middle">Average</text>
+<rect x="250" y="1866" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="286" y="1876" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.128</text>
+<rect x="322" y="1866" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="358" y="1876" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.148</text>
+<rect x="394" y="1866" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="430" y="1876" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.147</text>
+<rect x="486" y="1866" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="522" y="1876" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.126</text>
+<rect x="558" y="1866" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="594" y="1876" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.142</text>
+<rect x="630" y="1866" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="666" y="1876" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.146</text>
+<text x="3" y="1896" font-size="7" font-weight="bold" dominant-baseline="middle">Median</text>
+<rect x="250" y="1886" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="286" y="1896" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.129</text>
+<rect x="322" y="1886" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="358" y="1896" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.156</text>
+<rect x="394" y="1886" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="430" y="1896" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.148</text>
+<rect x="486" y="1886" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="522" y="1896" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.124</text>
+<rect x="558" y="1886" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="594" y="1896" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.148</text>
+<rect x="630" y="1886" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="666" y="1896" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.140</text>
+<text x="3" y="1916" font-size="7" font-weight="bold" dominant-baseline="middle">Min</text>
+<rect x="250" y="1906" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="286" y="1916" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.015</text>
+<rect x="322" y="1906" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="358" y="1916" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.047</text>
+<rect x="394" y="1906" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="430" y="1916" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.034</text>
+<rect x="486" y="1906" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="522" y="1916" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.016</text>
+<rect x="558" y="1906" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="594" y="1916" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.049</text>
+<rect x="630" y="1906" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="666" y="1916" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.030</text>
+<text x="3" y="1936" font-size="7" font-weight="bold" dominant-baseline="middle">Max</text>
+<rect x="250" y="1926" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="286" y="1936" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.228</text>
+<rect x="322" y="1926" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="358" y="1936" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.197</text>
+<rect x="394" y="1926" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="430" y="1936" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.339</text>
+<rect x="486" y="1926" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="522" y="1936" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.221</text>
+<rect x="558" y="1926" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="594" y="1936" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.195</text>
+<rect x="630" y="1926" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="666" y="1936" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.357</text>
+<text x="3" y="1956" font-size="7" font-weight="bold" dominant-baseline="middle">Std Dev</text>
+<rect x="250" y="1946" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="286" y="1956" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.040</text>
+<rect x="322" y="1946" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="358" y="1956" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.034</text>
+<rect x="394" y="1946" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="430" y="1956" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.060</text>
+<rect x="486" y="1946" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="522" y="1956" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.041</text>
+<rect x="558" y="1946" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="594" y="1956" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.034</text>
+<rect x="630" y="1946" width="72" height="20" fill="#e8e8e8" stroke="#bbb" stroke-width="0.5"/><text x="666" y="1956" font-size="8" font-weight="bold" text-anchor="middle" dominant-baseline="middle">0.063</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" font-family="Arial,sans-serif">
+<rect width="1100" height="580" fill="white"/>
+<text x="550" y="22" font-size="13" font-weight="bold" text-anchor="middle">USD | Infrastructure - USD | rolling SSM parameters</text>
+<text x="18" y="110" font-size="10" text-anchor="middle" transform="rotate(-90,18,110)">Beta</text>
+<rect x="80" y="40" width="840" height="140" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="cp40"><rect x="80" y="40" width="840" height="140"/></clipPath></defs>
+<line x1="80" y1="180.0" x2="920" y2="180.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="180.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.9630</text>
+<line x1="80" y1="133.3" x2="920" y2="133.3" stroke="#eee" stroke-width="1"/>
+<text x="77" y="133.3" font-size="9" text-anchor="end" dominant-baseline="middle">1.0603</text>
+<line x1="80" y1="86.7" x2="920" y2="86.7" stroke="#eee" stroke-width="1"/>
+<text x="77" y="86.7" font-size="9" text-anchor="end" dominant-baseline="middle">1.1575</text>
+<line x1="80" y1="40.0" x2="920" y2="40.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="40.0" font-size="9" text-anchor="end" dominant-baseline="middle">1.2548</text>
+<line x1="80.5" y1="40" x2="80.5" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="251.3" y1="40" x2="251.3" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="422.1" y1="40" x2="422.1" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="592.9" y1="40" x2="592.9" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="764.2" y1="40" x2="764.2" y2="180" stroke="#eee" stroke-width="1"/>
+<path d="M80.0,53.2L94.5,52.0L107.6,52.3L122.1,54.3L136.2,55.6L150.7,56.6L164.7,56.6L179.2,54.6L193.7,54.5L207.8,53.0L222.3,52.9L236.3,51.7L250.8,53.1L265.3,59.0L278.4,61.7L292.9,70.5L307.0,72.3L321.5,74.6L335.5,80.4L350.0,79.2L364.5,79.5L378.6,78.4L393.1,79.6L407.1,81.2L421.6,81.7L436.1,81.0L449.2,82.2L463.7,82.1L477.8,81.6L492.3,82.1L506.3,82.3L520.8,83.1L535.3,83.4L549.4,83.5L563.9,82.5L577.9,83.4L592.4,82.4L606.9,82.5L620.5,81.9L635.0,81.4L649.0,81.2L663.6,81.7L677.6,83.2L692.1,84.6L706.6,86.8L720.6,84.7L735.2,85.2L749.2,81.0L763.7,80.4L778.2,80.4L791.3,79.6L805.8,80.5L819.9,89.3L834.4,88.5L848.4,89.3L862.9,88.9L877.4,88.7L891.5,89.5L906.0,89.6L920.0,89.1" fill="none" stroke="#1f77b4" stroke-width="1.5" clip-path="url(#cp40)"/>
+<path d="M80.0,163.9L94.5,163.7L107.6,163.6L122.1,164.7L136.2,164.6L150.7,164.6L164.7,166.2L179.2,166.2L193.7,166.0L207.8,166.8L222.3,166.5L236.3,166.5L250.8,166.4L265.3,166.7L278.4,166.5L292.9,166.4L307.0,166.4L321.5,166.4L335.5,166.4L350.0,166.3L364.5,165.9L378.6,166.1L393.1,165.9L407.1,165.7L421.6,165.9L436.1,165.8L449.2,165.7L463.7,165.8L477.8,165.9L492.3,166.0L506.3,165.7L520.8,165.7L535.3,165.7L549.4,165.8L563.9,165.9L577.9,165.7L592.4,165.6L606.9,165.6L620.5,165.5L635.0,165.4L649.0,165.5L663.6,165.5L677.6,166.0L692.1,165.9L706.6,165.8L720.6,166.3L735.2,166.3L749.2,166.1L763.7,167.4L778.2,167.3L791.3,167.4L805.8,168.3L819.9,168.0L834.4,167.8L848.4,167.8L862.9,167.8L877.4,167.8L891.5,167.8L906.0,167.7L920.0,167.7" fill="none" stroke="#2ca02c" stroke-width="1.5" clip-path="url(#cp40)"/>
+<line x1="928" y1="52" x2="942" y2="52" stroke="#1f77b4" stroke-width="2"/><text x="945" y="52" font-size="9" dominant-baseline="middle">β_OLS market</text>
+<line x1="928" y1="68" x2="942" y2="68" stroke="#2ca02c" stroke-width="2"/><text x="945" y="68" font-size="9" dominant-baseline="middle">β_c proxy</text>
+<text x="18" y="280" font-size="10" text-anchor="middle" transform="rotate(-90,18,280)">Lambda</text>
+<rect x="80" y="210" width="840" height="140" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="cp210"><rect x="80" y="210" width="840" height="140"/></clipPath></defs>
+<line x1="80" y1="350.0" x2="920" y2="350.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="350.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.9717</text>
+<line x1="80" y1="303.3" x2="920" y2="303.3" stroke="#eee" stroke-width="1"/>
+<text x="77" y="303.3" font-size="9" text-anchor="end" dominant-baseline="middle">0.9755</text>
+<line x1="80" y1="256.7" x2="920" y2="256.7" stroke="#eee" stroke-width="1"/>
+<text x="77" y="256.7" font-size="9" text-anchor="end" dominant-baseline="middle">0.9793</text>
+<line x1="80" y1="210.0" x2="920" y2="210.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="210.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.9830</text>
+<line x1="80.5" y1="210" x2="80.5" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="251.3" y1="210" x2="251.3" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="422.1" y1="210" x2="422.1" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="592.9" y1="210" x2="592.9" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="764.2" y1="210" x2="764.2" y2="350" stroke="#eee" stroke-width="1"/>
+<path d="M80.0,338.3L94.5,335.5L107.6,338.3L122.1,308.5L136.2,307.5L150.7,308.5L164.7,288.3L179.2,287.3L193.7,289.7L207.8,289.3L222.3,290.7L236.3,291.0L250.8,290.6L265.3,291.5L278.4,293.9L292.9,323.5L307.0,324.9L321.5,326.9L335.5,281.2L350.0,282.1L364.5,284.0L378.6,257.6L393.1,258.7L407.1,259.7L421.6,237.9L436.1,238.0L449.2,238.8L463.7,235.2L477.8,234.5L492.3,234.9L506.3,237.7L520.8,238.3L535.3,238.9L549.4,231.4L563.9,231.3L577.9,231.9L592.4,230.0L606.9,230.2L620.5,230.7L635.0,229.0L649.0,229.4L663.6,229.8L677.6,222.2L692.1,221.7L706.6,221.9L720.6,223.9L735.2,224.4L749.2,222.8L763.7,229.6L778.2,229.4L791.3,229.7L805.8,245.9L819.9,248.1L834.4,247.9L848.4,248.5L862.9,248.3L877.4,248.5L891.5,249.0L906.0,249.4L920.0,249.4" fill="none" stroke="#d62728" stroke-width="1.5" clip-path="url(#cp210)"/>
+<line x1="928" y1="222" x2="942" y2="222" stroke="#d62728" stroke-width="2"/><text x="945" y="222" font-size="9" dominant-baseline="middle">λ smoothing</text>
+<text x="18" y="450" font-size="10" text-anchor="middle" transform="rotate(-90,18,450)">Alpha (weekly)</text>
+<rect x="80" y="380" width="840" height="140" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="cp380"><rect x="80" y="380" width="840" height="140"/></clipPath></defs>
+<line x1="80" y1="520.0" x2="920" y2="520.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="520.0" font-size="9" text-anchor="end" dominant-baseline="middle">-0.0014</text>
+<line x1="80" y1="473.3" x2="920" y2="473.3" stroke="#eee" stroke-width="1"/>
+<text x="77" y="473.3" font-size="9" text-anchor="end" dominant-baseline="middle">-0.0009</text>
+<line x1="80" y1="426.7" x2="920" y2="426.7" stroke="#eee" stroke-width="1"/>
+<text x="77" y="426.7" font-size="9" text-anchor="end" dominant-baseline="middle">-0.0004</text>
+<line x1="80" y1="380.0" x2="920" y2="380.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="380.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.0001</text>
+<line x1="80.5" y1="380" x2="80.5" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="80.5" y="532" font-size="9" text-anchor="middle">2021</text>
+<line x1="251.3" y1="380" x2="251.3" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="251.3" y="532" font-size="9" text-anchor="middle">2022</text>
+<line x1="422.1" y1="380" x2="422.1" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="422.1" y="532" font-size="9" text-anchor="middle">2023</text>
+<line x1="592.9" y1="380" x2="592.9" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="592.9" y="532" font-size="9" text-anchor="middle">2024</text>
+<line x1="764.2" y1="380" x2="764.2" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="764.2" y="532" font-size="9" text-anchor="middle">2025</text>
+<path d="M80.0,508.3L94.5,502.5L107.6,488.7L122.1,461.8L136.2,469.7L150.7,464.2L164.7,484.1L179.2,495.0L193.7,482.0L207.8,488.5L222.3,482.4L236.3,484.7L250.8,483.5L265.3,486.9L278.4,465.6L292.9,456.2L307.0,449.5L321.5,444.7L335.5,450.6L350.0,445.2L364.5,427.2L378.6,426.4L393.1,418.0L407.1,410.3L421.6,406.4L436.1,403.1L449.2,391.7L463.7,410.1L477.8,419.1L492.3,422.4L506.3,407.0L520.8,408.3L535.3,403.1L549.4,404.7L563.9,412.3L577.9,414.9L592.4,404.1L606.9,412.0L620.5,403.2L635.0,397.0L649.0,399.2L663.6,404.2L677.6,424.2L692.1,409.9L706.6,416.8L720.6,413.1L735.2,412.6L749.2,400.4L763.7,423.9L778.2,420.7L791.3,430.4L805.8,426.6L819.9,417.7L834.4,412.5L848.4,415.9L862.9,409.0L877.4,411.6L891.5,416.1L906.0,418.0L920.0,418.7" fill="none" stroke="#9467bd" stroke-width="1.5" clip-path="url(#cp380)"/>
+<line x1="928" y1="392" x2="942" y2="392" stroke="#9467bd" stroke-width="2"/><text x="945" y="392" font-size="9" dominant-baseline="middle">α (OLS intercept)</text>
+<text x="500" y="577" font-size="10" text-anchor="middle">AS-OF date</text>
+</svg>

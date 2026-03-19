@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" font-family="Arial,sans-serif">
+<rect width="1100" height="580" fill="white"/>
+<text x="550" y="22" font-size="13" font-weight="bold" text-anchor="middle">CHF | Debt - Senior - CHF | rolling SSM parameters</text>
+<text x="18" y="110" font-size="10" text-anchor="middle" transform="rotate(-90,18,110)">Beta</text>
+<rect x="80" y="40" width="840" height="140" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="cp40"><rect x="80" y="40" width="840" height="140"/></clipPath></defs>
+<line x1="80" y1="180.0" x2="920" y2="180.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="180.0" font-size="9" text-anchor="end" dominant-baseline="middle">-0.1400</text>
+<line x1="80" y1="133.3" x2="920" y2="133.3" stroke="#eee" stroke-width="1"/>
+<text x="77" y="133.3" font-size="9" text-anchor="end" dominant-baseline="middle">0.4600</text>
+<line x1="80" y1="86.7" x2="920" y2="86.7" stroke="#eee" stroke-width="1"/>
+<text x="77" y="86.7" font-size="9" text-anchor="end" dominant-baseline="middle">1.0600</text>
+<line x1="80" y1="40.0" x2="920" y2="40.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="40.0" font-size="9" text-anchor="end" dominant-baseline="middle">1.6600</text>
+<line x1="153.2" y1="40" x2="153.2" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="250.1" y1="40" x2="250.1" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="346.9" y1="40" x2="346.9" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="444.0" y1="40" x2="444.0" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="540.9" y1="40" x2="540.9" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="637.7" y1="40" x2="637.7" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="734.5" y1="40" x2="734.5" y2="180" stroke="#eee" stroke-width="1"/>
+<line x1="831.6" y1="40" x2="831.6" y2="180" stroke="#eee" stroke-width="1"/>
+<path d="M80.0,145.8L88.0,145.8L96.2,145.8L104.1,145.8L112.4,145.8L120.6,145.8L128.6,145.8L136.8,145.8L144.7,145.8L153.0,145.8L161.2,145.8L168.6,145.8L176.8,145.8L184.8,145.8L193.0,145.8L201.0,145.8L209.2,145.8L217.4,145.8L225.4,145.8L233.6,145.8L241.6,145.8L249.8,145.8L258.0,145.8L265.5,145.8L273.7,145.8L281.6,145.8L289.9,145.8L297.8,145.8L306.1,145.8L314.3,145.8L322.2,145.8L330.5,145.8L338.4,145.8L346.6,145.8L354.9,145.8L362.6,145.8L370.8,129.3L378.7,125.9L387.0,127.1L394.9,129.2L403.2,128.8L411.4,129.6L419.3,129.4L427.6,129.5L435.5,129.5L443.8,130.0L452.0,130.9L459.4,131.5L467.6,131.7L475.6,131.6L483.8,131.6L491.8,131.6L500.0,132.3L508.2,132.8L516.2,133.2L524.4,133.6L532.4,134.2L540.6,134.2L548.8,134.6L556.2,135.1L564.5,134.8L572.4,135.0L580.7,134.8L588.6,133.3L596.8,132.7L605.1,133.5L613.0,132.6L621.3,134.0L629.2,135.2L637.4,135.4L645.7,134.2L653.1,134.4L661.3,136.7L669.3,137.0L677.5,137.4L685.5,137.5L693.7,137.6L701.9,138.0L709.9,138.2L718.1,138.4L726.1,138.6L734.3,138.6L742.5,138.9L750.2,139.0L758.4,139.3L766.4,139.5L774.6,139.4L782.6,139.9L790.8,140.2L799.0,141.7L807.0,142.0L815.2,142.5L823.2,142.7L831.4,142.9L839.6,143.1L847.0,143.1L855.3,143.4L863.2,143.1L871.4,143.4L879.4,143.3L887.6,143.4L895.9,143.6L903.8,143.7L912.0,143.8L920.0,143.9" fill="none" stroke="#1f77b4" stroke-width="1.5" clip-path="url(#cp40)"/>
+<path d="M80.0,163.1L88.0,168.3L96.2,168.3L104.1,168.3L112.4,162.6L120.6,168.3L128.6,168.3L136.8,161.1L144.7,168.3L153.0,158.6L161.2,168.3L168.6,168.3L176.8,168.3L184.8,168.3L193.0,168.3L201.0,168.3L209.2,159.2L217.4,168.3L225.4,168.3L233.6,168.3L241.6,168.3L249.8,168.3L258.0,168.3L265.5,168.3L273.7,168.3L281.6,168.3L289.9,164.0L297.8,168.3L306.1,157.7L314.3,168.3L322.2,168.3L330.5,168.3L338.4,168.3L346.6,168.3L354.9,168.3L362.6,168.3L370.8,132.9L378.7,150.7L387.0,135.3L394.9,168.3L403.2,134.8L411.4,135.4L419.3,135.3L427.6,135.5L435.5,135.7L443.8,156.1L452.0,137.2L459.4,137.6L467.6,159.3L475.6,139.8L483.8,168.3L491.8,140.1L500.0,168.3L508.2,134.5L516.2,142.8L524.4,143.1L532.4,143.5L540.6,143.6L548.8,143.9L556.2,144.1L564.5,142.9L572.4,142.6L580.7,142.0L588.6,139.6L596.8,168.3L605.1,139.4L613.0,51.7L621.3,138.6L629.2,139.2L637.4,139.3L645.7,138.1L653.1,168.0L661.3,140.1L669.3,140.5L677.5,140.9L685.5,142.1L693.7,155.8L701.9,142.6L709.9,168.3L718.1,145.1L726.1,133.5L734.3,147.0L742.5,147.2L750.2,147.4L758.4,168.2L766.4,168.3L774.6,168.3L782.6,149.5L790.8,149.7L799.0,150.9L807.0,150.5L815.2,150.9L823.2,151.1L831.4,151.1L839.6,151.3L847.0,148.9L855.3,151.7L863.2,151.2L871.4,151.5L879.4,151.5L887.6,151.7L895.9,151.9L903.8,168.3L912.0,168.3L920.0,168.3" fill="none" stroke="#2ca02c" stroke-width="1.5" clip-path="url(#cp40)"/>
+<line x1="928" y1="52" x2="942" y2="52" stroke="#1f77b4" stroke-width="2"/><text x="945" y="52" font-size="9" dominant-baseline="middle">β_OLS market</text>
+<line x1="928" y1="68" x2="942" y2="68" stroke="#2ca02c" stroke-width="2"/><text x="945" y="68" font-size="9" dominant-baseline="middle">β_c proxy</text>
+<text x="18" y="280" font-size="10" text-anchor="middle" transform="rotate(-90,18,280)">Lambda</text>
+<rect x="80" y="210" width="840" height="140" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="cp210"><rect x="80" y="210" width="840" height="140"/></clipPath></defs>
+<line x1="80" y1="350.0" x2="920" y2="350.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="350.0" font-size="9" text-anchor="end" dominant-baseline="middle">-0.0889</text>
+<line x1="80" y1="303.3" x2="920" y2="303.3" stroke="#eee" stroke-width="1"/>
+<text x="77" y="303.3" font-size="9" text-anchor="end" dominant-baseline="middle">0.3067</text>
+<line x1="80" y1="256.7" x2="920" y2="256.7" stroke="#eee" stroke-width="1"/>
+<text x="77" y="256.7" font-size="9" text-anchor="end" dominant-baseline="middle">0.7023</text>
+<line x1="80" y1="210.0" x2="920" y2="210.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="210.0" font-size="9" text-anchor="end" dominant-baseline="middle">1.0979</text>
+<line x1="153.2" y1="210" x2="153.2" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="250.1" y1="210" x2="250.1" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="346.9" y1="210" x2="346.9" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="444.0" y1="210" x2="444.0" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="540.9" y1="210" x2="540.9" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="637.7" y1="210" x2="637.7" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="734.5" y1="210" x2="734.5" y2="350" stroke="#eee" stroke-width="1"/>
+<line x1="831.6" y1="210" x2="831.6" y2="350" stroke="#eee" stroke-width="1"/>
+<path d="M80.0,223.2L88.0,245.0L96.2,222.0L104.1,222.1L112.4,223.3L120.6,338.3L128.6,249.1L136.8,223.8L144.7,222.7L153.0,225.6L161.2,223.2L168.6,245.2L176.8,222.5L184.8,222.5L193.0,221.7L201.0,222.5L209.2,226.3L217.4,222.5L225.4,222.5L233.6,222.5L241.6,222.5L249.8,222.3L258.0,222.3L265.5,222.4L273.7,222.1L281.6,222.4L289.9,223.0L297.8,338.3L306.1,226.2L314.3,338.3L322.2,338.3L330.5,242.7L338.4,338.3L346.6,222.5L354.9,222.5L362.6,222.5L370.8,230.8L378.7,227.6L387.0,228.7L394.9,338.3L403.2,227.8L411.4,227.7L419.3,227.7L427.6,227.7L435.5,227.7L443.8,238.2L452.0,226.8L459.4,226.7L467.6,225.9L475.6,225.6L483.8,221.7L491.8,225.5L500.0,222.2L508.2,227.9L516.2,225.3L524.4,225.2L532.4,225.2L540.6,225.2L548.8,225.1L556.2,225.1L564.5,225.2L572.4,225.2L580.7,225.3L588.6,225.4L596.8,338.3L605.1,225.4L613.0,338.3L621.3,225.3L629.2,225.2L637.4,225.1L645.7,225.3L653.1,221.7L661.3,225.0L669.3,224.9L677.5,224.9L685.5,224.7L693.7,239.3L701.9,224.6L709.9,338.3L718.1,224.3L726.1,338.3L734.3,224.1L742.5,224.1L750.2,224.1L758.4,221.7L766.4,338.3L774.6,338.3L782.6,223.9L790.8,223.9L799.0,223.7L807.0,223.8L815.2,223.8L823.2,223.7L831.4,223.7L839.6,223.7L847.0,224.1L855.3,223.6L863.2,223.7L871.4,223.7L879.4,223.7L887.6,223.6L895.9,223.6L903.8,338.3L912.0,338.3L920.0,222.4" fill="none" stroke="#d62728" stroke-width="1.5" clip-path="url(#cp210)"/>
+<line x1="928" y1="222" x2="942" y2="222" stroke="#d62728" stroke-width="2"/><text x="945" y="222" font-size="9" dominant-baseline="middle">λ smoothing</text>
+<text x="18" y="450" font-size="10" text-anchor="middle" transform="rotate(-90,18,450)">Alpha (weekly)</text>
+<rect x="80" y="380" width="840" height="140" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="cp380"><rect x="80" y="380" width="840" height="140"/></clipPath></defs>
+<line x1="80" y1="520.0" x2="920" y2="520.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="520.0" font-size="9" text-anchor="end" dominant-baseline="middle">-0.0002</text>
+<line x1="80" y1="473.3" x2="920" y2="473.3" stroke="#eee" stroke-width="1"/>
+<text x="77" y="473.3" font-size="9" text-anchor="end" dominant-baseline="middle">0.0001</text>
+<line x1="80" y1="426.7" x2="920" y2="426.7" stroke="#eee" stroke-width="1"/>
+<text x="77" y="426.7" font-size="9" text-anchor="end" dominant-baseline="middle">0.0004</text>
+<line x1="80" y1="380.0" x2="920" y2="380.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="380.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.0007</text>
+<line x1="153.2" y1="380" x2="153.2" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="153.2" y="532" font-size="9" text-anchor="middle">2018</text>
+<line x1="250.1" y1="380" x2="250.1" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="250.1" y="532" font-size="9" text-anchor="middle">2019</text>
+<line x1="346.9" y1="380" x2="346.9" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="346.9" y="532" font-size="9" text-anchor="middle">2020</text>
+<line x1="444.0" y1="380" x2="444.0" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="444.0" y="532" font-size="9" text-anchor="middle">2021</text>
+<line x1="540.9" y1="380" x2="540.9" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="540.9" y="532" font-size="9" text-anchor="middle">2022</text>
+<line x1="637.7" y1="380" x2="637.7" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="637.7" y="532" font-size="9" text-anchor="middle">2023</text>
+<line x1="734.5" y1="380" x2="734.5" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="734.5" y="532" font-size="9" text-anchor="middle">2024</text>
+<line x1="831.6" y1="380" x2="831.6" y2="520" stroke="#eee" stroke-width="1"/>
+<text x="831.6" y="532" font-size="9" text-anchor="middle">2025</text>
+<path d="M80.0,419.6L88.0,418.6L96.2,417.1L104.1,418.3L112.4,415.5L120.6,417.9L128.6,415.9L136.8,413.7L144.7,415.4L153.0,414.8L161.2,410.7L168.6,412.2L176.8,412.1L184.8,411.3L193.0,412.4L201.0,414.7L209.2,411.1L217.4,409.6L225.4,407.7L233.6,410.4L241.6,414.5L249.8,430.1L258.0,418.5L265.5,409.9L273.7,411.7L281.6,403.6L289.9,404.8L297.8,404.4L306.1,401.0L314.3,403.0L322.2,397.8L330.5,400.1L338.4,397.7L346.6,391.8L354.9,391.7L362.6,392.2L370.8,508.3L378.7,497.2L387.0,485.8L394.9,476.4L403.2,470.4L411.4,461.1L419.3,460.5L427.6,459.8L435.5,455.7L443.8,448.6L452.0,443.4L459.4,439.3L467.6,438.6L475.6,438.2L483.8,435.2L491.8,435.1L500.0,437.9L508.2,436.7L516.2,433.3L524.4,432.7L532.4,434.5L540.6,431.7L548.8,429.3L556.2,430.1L564.5,426.6L572.4,422.8L580.7,434.5L588.6,443.0L596.8,438.6L605.1,431.6L613.0,439.5L621.3,432.7L629.2,435.4L637.4,435.0L645.7,431.7L653.1,429.2L661.3,432.4L669.3,430.4L677.5,429.9L685.5,423.9L693.7,422.0L701.9,418.6L709.9,415.2L718.1,414.5L726.1,415.7L734.3,415.4L742.5,414.4L750.2,412.1L758.4,411.1L766.4,408.3L774.6,407.8L782.6,408.9L790.8,409.8L799.0,409.6L807.0,408.9L815.2,404.1L823.2,403.2L831.4,401.1L839.6,400.6L847.0,402.0L855.3,405.1L863.2,406.1L871.4,401.6L879.4,400.6L887.6,398.9L895.9,399.2L903.8,399.3L912.0,399.8L920.0,399.3" fill="none" stroke="#9467bd" stroke-width="1.5" clip-path="url(#cp380)"/>
+<line x1="928" y1="392" x2="942" y2="392" stroke="#9467bd" stroke-width="2"/><text x="945" y="392" font-size="9" dominant-baseline="middle">α (OLS intercept)</text>
+<text x="500" y="577" font-size="10" text-anchor="middle">AS-OF date</text>
+</svg>

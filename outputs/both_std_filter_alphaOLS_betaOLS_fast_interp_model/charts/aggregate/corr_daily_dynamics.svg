@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" font-family="Arial,sans-serif">
+<rect width="1100" height="420" fill="white"/>
+<text x="550" y="20" font-size="13" font-weight="bold" text-anchor="middle">Rolling correlation (daily) — cross-asset median ± IQR</text>
+<text x="15" y="210" font-size="10" text-anchor="middle" transform="rotate(-90,15,210)">Correlation</text>
+<rect x="80" y="40" width="840" height="330" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="bc"><rect x="80" y="40" width="840" height="330"/></clipPath></defs>
+<line x1="482.9" y1="40" x2="482.9" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="482.9" y="383" font-size="9" text-anchor="middle">2025</text>
+<line x1="80" y1="370.0" x2="920" y2="370.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="370.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.404</text>
+<line x1="80" y1="304.0" x2="920" y2="304.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="304.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.524</text>
+<line x1="80" y1="238.0" x2="920" y2="238.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="238.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.644</text>
+<line x1="80" y1="172.0" x2="920" y2="172.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="172.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.764</text>
+<line x1="80" y1="106.0" x2="920" y2="106.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="106.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.885</text>
+<line x1="80" y1="40.0" x2="920" y2="40.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="40.0" font-size="9" text-anchor="end" dominant-baseline="middle">1.005</text>
+<path d="M80.0,77.3L120.7,95.6L160.1,95.9L200.8,98.2L240.1,94.0L280.8,92.2L321.5,88.5L360.9,85.6L401.6,86.7L440.9,87.5L481.6,91.6L522.3,94.2L559.1,95.0L599.8,92.8L639.1,83.1L679.8,83.7L719.2,84.8L759.9,83.9L800.6,84.5L839.9,84.9L880.6,85.7L920.0,85.6L920.0,127.4L880.6,124.5L839.9,125.4L800.6,127.8L759.9,120.6L719.2,124.7L679.8,119.5L639.1,114.5L599.8,168.4L559.1,176.5L522.3,175.3L481.6,173.9L440.9,176.1L401.6,165.5L360.9,163.5L321.5,160.5L280.8,167.4L240.1,158.9L200.8,151.7L160.1,161.8L120.7,174.1L80.0,156.3Z" fill="rgba(31,119,180,0.15)" clip-path="url(#bc)"/>
+<path d="M80.0,119.7L120.7,139.0L160.1,135.3L200.8,128.4L240.1,130.6L280.8,134.0L321.5,132.9L360.9,135.1L401.6,130.5L440.9,135.4L481.6,143.9L522.3,135.7L559.1,142.7L599.8,134.4L639.1,117.0L679.8,120.8L719.2,126.4L759.9,120.3L800.6,124.9L839.9,123.0L880.6,117.2L920.0,124.5" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="4,3" clip-path="url(#bc)"/>
+<path d="M80.0,104.0L120.7,125.6L160.1,128.0L200.8,117.4L240.1,114.7L280.8,110.5L321.5,105.7L360.9,106.3L401.6,105.9L440.9,107.9L481.6,111.6L522.3,111.8L559.1,114.0L599.8,112.2L639.1,98.8L679.8,99.4L719.2,100.2L759.9,98.7L800.6,99.6L839.9,101.0L880.6,101.9L920.0,102.4" fill="none" stroke="#1f77b4" stroke-width="2" clip-path="url(#bc)"/>
+<path d="M80.0,62.8L120.7,66.5L160.1,65.6L200.8,63.4L240.1,64.6L280.8,65.4L321.5,64.6L360.9,69.1L401.6,70.2L440.9,68.1L481.6,67.2L522.3,68.1L559.1,68.0L599.8,70.1L639.1,69.2L679.8,70.0L719.2,68.1L759.9,71.4L800.6,71.0L839.9,71.4L880.6,72.7L920.0,72.1L920.0,99.2L880.6,100.7L839.9,97.0L800.6,96.8L759.9,98.0L719.2,95.9L679.8,96.4L639.1,95.9L599.8,101.9L559.1,97.7L522.3,99.9L481.6,91.2L440.9,94.4L401.6,92.7L360.9,88.9L321.5,85.5L280.8,86.5L240.1,87.5L200.8,87.8L160.1,94.1L120.7,94.9L80.0,81.5Z" fill="rgba(44,160,44,0.15)" clip-path="url(#bc)"/>
+<path d="M80.0,88.7L120.7,89.5L160.1,91.9L200.8,87.0L240.1,88.8L280.8,87.5L321.5,88.3L360.9,92.4L401.6,96.5L440.9,101.0L481.6,87.7L522.3,101.6L559.1,98.2L599.8,99.8L639.1,97.2L679.8,92.8L719.2,91.0L759.9,100.4L800.6,97.5L839.9,102.0L880.6,104.3L920.0,100.2" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="4,3" clip-path="url(#bc)"/>
+<path d="M80.0,69.4L120.7,75.9L160.1,74.6L200.8,70.9L240.1,71.4L280.8,72.9L321.5,76.1L360.9,79.0L401.6,80.1L440.9,80.6L481.6,79.6L522.3,82.6L559.1,81.1L599.8,82.1L639.1,78.9L679.8,82.3L719.2,79.2L759.9,83.6L800.6,82.3L839.9,82.4L880.6,83.3L920.0,81.6" fill="none" stroke="#2ca02c" stroke-width="2" clip-path="url(#bc)"/>
+<path d="M80.0,162.5L120.7,215.2L160.1,205.0L200.8,185.9L240.1,182.8L280.8,179.3L321.5,176.0L360.9,179.8L401.6,181.6L440.9,187.8L481.6,189.2L522.3,186.9L559.1,189.2L599.8,190.0L639.1,174.9L679.8,175.6L719.2,176.3L759.9,179.1L800.6,181.1L839.9,182.3L880.6,185.3L920.0,186.8L920.0,300.5L880.6,300.0L839.9,299.5L800.6,299.0L759.9,296.8L719.2,290.5L679.8,289.2L639.1,287.6L599.8,335.9L559.1,347.2L522.3,347.2L481.6,339.0L440.9,342.5L401.6,330.3L360.9,320.8L321.5,315.2L280.8,314.0L240.1,295.4L200.8,300.8L160.1,321.9L120.7,324.1L80.0,295.6Z" fill="rgba(214,39,40,0.15)" clip-path="url(#bc)"/>
+<path d="M80.0,251.1L120.7,284.8L160.1,270.4L200.8,251.9L240.1,258.9L280.8,262.1L321.5,259.1L360.9,259.7L401.6,253.3L440.9,263.2L481.6,271.1L522.3,274.8L559.1,275.7L599.8,264.4L639.1,251.2L679.8,254.9L719.2,256.6L759.9,259.9L800.6,262.5L839.9,264.0L880.6,265.0L920.0,266.4" fill="none" stroke="#d62728" stroke-width="1" stroke-dasharray="4,3" clip-path="url(#bc)"/>
+<path d="M80.0,200.4L120.7,298.1L160.1,280.4L200.8,259.6L240.1,269.7L280.8,263.2L321.5,250.4L360.9,255.9L401.6,253.1L440.9,253.2L481.6,243.3L522.3,242.1L559.1,249.0L599.8,266.4L639.1,243.2L679.8,247.4L719.2,248.8L759.9,252.3L800.6,257.1L839.9,258.8L880.6,259.7L920.0,262.2" fill="none" stroke="#d62728" stroke-width="2" clip-path="url(#bc)"/>
+<rect x="928" y="49" width="14" height="10" fill="rgba(31,119,180,0.2)"/>
+<line x1="928" y1="54" x2="942" y2="54" stroke="#1f77b4" stroke-width="2"/><text x="945" y="54" font-size="9" dominant-baseline="middle">corr(r*,Mkt) (med/mean/IQR)</text>
+<rect x="928" y="71" width="14" height="10" fill="rgba(44,160,44,0.2)"/>
+<line x1="928" y1="76" x2="942" y2="76" stroke="#2ca02c" stroke-width="2"/><text x="945" y="76" font-size="9" dominant-baseline="middle">corr(r*,Prx) (med/mean/IQR)</text>
+<rect x="928" y="93" width="14" height="10" fill="rgba(214,39,40,0.2)"/>
+<line x1="928" y1="98" x2="942" y2="98" stroke="#d62728" stroke-width="2"/><text x="945" y="98" font-size="9" dominant-baseline="middle">corr(Prx,Mkt) (med/mean/IQR)</text>
+<text x="500" y="417" font-size="10" text-anchor="middle">AS-OF date</text>
+</svg>

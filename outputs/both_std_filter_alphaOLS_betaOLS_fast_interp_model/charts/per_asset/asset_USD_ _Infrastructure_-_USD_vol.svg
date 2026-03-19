@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" font-family="Arial,sans-serif">
+<rect width="1100" height="420" fill="white"/>
+<text x="550" y="20" font-size="13" font-weight="bold" text-anchor="middle">USD | Infrastructure - USD | rolling annualized volatility</text>
+<text x="15" y="210" font-size="10" text-anchor="middle" transform="rotate(-90,15,210)">Annualized vol</text>
+<rect x="80" y="40" width="840" height="330" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="pa"><rect x="80" y="40" width="840" height="330"/></clipPath></defs>
+<line x1="80.5" y1="40" x2="80.5" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="80.5" y="383" font-size="9" text-anchor="middle">2021</text>
+<line x1="251.3" y1="40" x2="251.3" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="251.3" y="383" font-size="9" text-anchor="middle">2022</text>
+<line x1="422.1" y1="40" x2="422.1" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="422.1" y="383" font-size="9" text-anchor="middle">2023</text>
+<line x1="592.9" y1="40" x2="592.9" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="592.9" y="383" font-size="9" text-anchor="middle">2024</text>
+<line x1="764.2" y1="40" x2="764.2" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="764.2" y="383" font-size="9" text-anchor="middle">2025</text>
+<line x1="80" y1="370.0" x2="920" y2="370.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="370.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.101</text>
+<line x1="80" y1="304.0" x2="920" y2="304.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="304.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.150</text>
+<line x1="80" y1="238.0" x2="920" y2="238.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="238.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.199</text>
+<line x1="80" y1="172.0" x2="920" y2="172.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="172.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.248</text>
+<line x1="80" y1="106.0" x2="920" y2="106.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="106.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.297</text>
+<line x1="80" y1="40.0" x2="920" y2="40.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="40.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.346</text>
+<path d="M80.0,95.6L94.5,91.9L107.6,92.1L122.1,104.1L136.2,107.8L150.7,109.1L164.7,116.8L179.2,112.7L193.7,114.7L207.8,109.5L222.3,108.6L236.3,106.8L250.8,108.6L265.3,255.3L278.4,259.4L292.9,253.0L307.0,273.8L321.5,266.5L335.5,238.4L350.0,238.2L364.5,233.0L378.6,219.2L393.1,216.2L407.1,218.4L421.6,219.1L436.1,220.3L449.2,219.5L463.7,210.2L477.8,209.4L492.3,212.6L506.3,212.9L520.8,216.3L535.3,218.9L549.4,218.4L563.9,220.8L577.9,215.5L592.4,219.0L606.9,228.6L620.5,230.7L635.0,237.5L649.0,267.9L663.6,270.0L677.6,285.2L692.1,319.8L706.6,306.9L720.6,304.3L735.2,308.9L749.2,293.7L763.7,292.0L778.2,300.0L791.3,300.0L805.8,290.2L819.9,245.2L834.4,240.5L848.4,239.8L862.9,241.6L877.4,243.8L891.5,249.8L906.0,254.0L920.0,253.6" fill="none" stroke="#1f77b4" stroke-width="1.8" clip-path="url(#pa)"/>
+<path d="M80.0,190.9L94.5,189.4L107.6,187.0L122.1,187.5L136.2,191.6L150.7,192.0L164.7,198.4L179.2,196.2L193.7,196.5L207.8,192.9L222.3,192.0L236.3,191.6L250.8,193.2L265.3,302.4L278.4,305.7L292.9,293.7L307.0,303.2L321.5,296.5L335.5,269.1L350.0,270.3L364.5,266.3L378.6,259.0L393.1,255.8L407.1,254.3L421.6,255.1L436.1,257.0L449.2,256.2L463.7,248.6L477.8,248.6L492.3,250.3L506.3,249.9L520.8,250.9L535.3,253.1L549.4,252.4L563.9,255.4L577.9,250.5L592.4,256.6L606.9,268.4L620.5,271.0L635.0,278.0L649.0,307.1L663.6,309.1L677.6,319.8L692.1,347.2L706.6,336.2L720.6,338.0L735.2,342.0L749.2,333.7L763.7,334.9L778.2,342.2L791.3,342.5L805.8,333.0L819.9,282.3L834.4,279.6L848.4,279.3L862.9,280.9L877.4,283.1L891.5,286.6L906.0,290.6L920.0,290.0" fill="none" stroke="#ff7f0e" stroke-width="1.8" clip-path="url(#pa)"/>
+<path d="M80.0,74.2L94.5,67.1L107.6,65.6L122.1,65.9L136.2,68.6L150.7,68.1L164.7,71.8L179.2,69.7L193.7,72.0L207.8,66.9L222.3,65.4L236.3,63.2L250.8,62.8L265.3,209.9L278.4,212.5L292.9,211.0L307.0,247.2L321.5,242.1L335.5,223.2L350.0,222.2L364.5,216.9L378.6,199.7L393.1,196.4L407.1,205.2L421.6,207.9L436.1,208.7L449.2,207.0L463.7,198.1L477.8,196.3L492.3,200.8L506.3,201.6L520.8,207.3L535.3,209.3L549.4,208.8L563.9,210.1L577.9,205.6L592.4,206.5L606.9,211.6L620.5,212.6L635.0,217.4L649.0,243.1L663.6,244.5L677.6,260.3L692.1,289.7L706.6,277.8L720.6,272.0L735.2,275.8L749.2,255.1L763.7,251.6L778.2,259.4L791.3,260.5L805.8,253.3L819.9,222.4L834.4,217.0L848.4,215.6L862.9,217.1L877.4,219.5L891.5,227.1L906.0,230.2L920.0,231.0" fill="none" stroke="#2ca02c" stroke-width="1.8" clip-path="url(#pa)"/>
+<line x1="928" y1="54" x2="942" y2="54" stroke="#1f77b4" stroke-width="2"/><text x="945" y="54" font-size="9" dominant-baseline="middle">SSM r* vol</text>
+<line x1="928" y1="72" x2="942" y2="72" stroke="#ff7f0e" stroke-width="2"/><text x="945" y="72" font-size="9" dominant-baseline="middle">Market vol</text>
+<line x1="928" y1="90" x2="942" y2="90" stroke="#2ca02c" stroke-width="2"/><text x="945" y="90" font-size="9" dominant-baseline="middle">Proxy vol</text>
+<text x="500" y="417" font-size="10" text-anchor="middle">AS-OF date</text>
+</svg>

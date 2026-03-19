@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" font-family="Arial,sans-serif">
+<rect width="1100" height="420" fill="white"/>
+<text x="550" y="20" font-size="13" font-weight="bold" text-anchor="middle">Rolling annualized volatility (daily, √252) — cross-asset median ± IQR</text>
+<text x="15" y="210" font-size="10" text-anchor="middle" transform="rotate(-90,15,210)">Annualized vol</text>
+<rect x="80" y="40" width="840" height="330" fill="none" stroke="#ccc" stroke-width="1"/>
+<defs><clipPath id="bc"><rect x="80" y="40" width="840" height="330"/></clipPath></defs>
+<line x1="482.9" y1="40" x2="482.9" y2="370" stroke="#eee" stroke-width="1"/>
+<text x="482.9" y="383" font-size="9" text-anchor="middle">2025</text>
+<line x1="80" y1="370.0" x2="920" y2="370.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="370.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.089</text>
+<line x1="80" y1="304.0" x2="920" y2="304.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="304.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.111</text>
+<line x1="80" y1="238.0" x2="920" y2="238.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="238.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.132</text>
+<line x1="80" y1="172.0" x2="920" y2="172.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="172.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.154</text>
+<line x1="80" y1="106.0" x2="920" y2="106.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="106.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.175</text>
+<line x1="80" y1="40.0" x2="920" y2="40.0" stroke="#eee" stroke-width="1"/>
+<text x="77" y="40.0" font-size="9" text-anchor="end" dominant-baseline="middle">0.196</text>
+<path d="M80.0,158.9L120.7,234.6L160.1,205.0L200.8,209.8L240.1,241.9L280.8,233.1L321.5,213.6L360.9,230.1L401.6,239.1L440.9,240.4L481.6,232.6L522.3,236.6L559.1,243.3L599.8,227.2L639.1,118.8L679.8,124.8L719.2,136.1L759.9,147.2L800.6,152.4L839.9,165.6L880.6,171.4L920.0,174.2L920.0,292.7L880.6,290.1L839.9,286.7L800.6,279.3L759.9,274.8L719.2,271.1L679.8,265.5L639.1,257.6L599.8,312.7L559.1,313.4L522.3,308.1L481.6,312.8L440.9,321.5L401.6,309.6L360.9,305.8L321.5,299.2L280.8,312.4L240.1,317.0L200.8,321.7L160.1,329.7L120.7,347.2L80.0,300.1Z" fill="rgba(31,119,180,0.15)" clip-path="url(#bc)"/>
+<path d="M80.0,270.1L120.7,316.8L160.1,303.9L200.8,293.2L240.1,307.2L280.8,298.2L321.5,280.2L360.9,283.1L401.6,291.3L440.9,292.7L481.6,292.3L522.3,294.1L559.1,297.8L599.8,292.4L639.1,219.5L679.8,224.6L719.2,231.5L759.9,240.5L800.6,244.0L839.9,253.5L880.6,260.4L920.0,258.3" fill="none" stroke="#1f77b4" stroke-width="1" stroke-dasharray="4,3" clip-path="url(#bc)"/>
+<path d="M80.0,266.4L120.7,331.3L160.1,302.6L200.8,294.3L240.1,281.4L280.8,280.4L321.5,261.1L360.9,263.1L401.6,270.9L440.9,271.2L481.6,278.4L522.3,276.5L559.1,279.5L599.8,275.7L639.1,221.0L679.8,229.9L719.2,237.5L759.9,242.4L800.6,245.6L839.9,254.7L880.6,259.4L920.0,261.8" fill="none" stroke="#1f77b4" stroke-width="2" clip-path="url(#bc)"/>
+<path d="M80.0,215.8L120.7,298.1L160.1,282.2L200.8,290.9L240.1,276.0L280.8,268.7L321.5,248.2L360.9,249.2L401.6,253.6L440.9,246.4L481.6,254.6L522.3,261.4L559.1,260.9L599.8,242.0L639.1,91.4L679.8,95.4L719.2,109.2L759.9,121.7L800.6,128.4L839.9,141.3L880.6,144.5L920.0,146.4L920.0,229.4L880.6,228.1L839.9,224.2L800.6,216.0L759.9,209.6L719.2,204.7L679.8,194.5L639.1,189.2L599.8,291.5L559.1,297.6L522.3,294.9L481.6,289.6L440.9,286.4L401.6,291.9L360.9,289.0L321.5,283.6L280.8,313.8L240.1,316.5L200.8,322.4L160.1,313.9L120.7,307.9L80.0,252.0Z" fill="rgba(255,127,14,0.15)" clip-path="url(#bc)"/>
+<path d="M80.0,247.4L120.7,311.8L160.1,302.6L200.8,307.7L240.1,305.4L280.8,300.2L321.5,264.4L360.9,267.3L401.6,273.1L440.9,268.6L481.6,272.8L522.3,278.1L559.1,279.9L599.8,265.2L639.1,164.5L679.8,170.3L719.2,180.1L759.9,186.4L800.6,191.3L839.9,201.0L880.6,204.5L920.0,206.1" fill="none" stroke="#ff7f0e" stroke-width="1" stroke-dasharray="4,3" clip-path="url(#bc)"/>
+<path d="M80.0,218.1L120.7,307.1L160.1,297.0L200.8,300.5L240.1,312.3L280.8,302.7L321.5,253.7L360.9,263.5L401.6,272.3L440.9,267.1L481.6,264.0L522.3,266.1L559.1,269.7L599.8,242.9L639.1,148.2L679.8,156.8L719.2,164.7L759.9,168.1L800.6,172.0L839.9,181.8L880.6,187.7L920.0,189.4" fill="none" stroke="#ff7f0e" stroke-width="2" clip-path="url(#bc)"/>
+<path d="M80.0,62.8L120.7,140.1L160.1,105.1L200.8,117.6L240.1,149.7L280.8,155.5L321.5,151.7L360.9,171.0L401.6,176.4L440.9,169.8L481.6,161.2L522.3,163.5L559.1,171.3L599.8,164.5L639.1,107.6L679.8,111.1L719.2,121.9L759.9,129.4L800.6,131.0L839.9,140.8L880.6,147.1L920.0,146.6L920.0,235.1L880.6,232.5L839.9,227.9L800.6,221.3L759.9,218.8L719.2,213.0L679.8,203.0L639.1,198.7L599.8,239.3L559.1,248.9L522.3,245.1L481.6,236.4L440.9,238.4L401.6,242.5L360.9,235.0L321.5,228.3L280.8,266.3L240.1,264.8L200.8,282.5L160.1,283.6L120.7,304.5L80.0,227.4Z" fill="rgba(44,160,44,0.15)" clip-path="url(#bc)"/>
+<path d="M80.0,193.6L120.7,242.1L160.1,216.6L200.8,216.9L240.1,221.6L280.8,219.1L321.5,200.4L360.9,208.9L401.6,215.2L440.9,210.8L481.6,212.3L522.3,213.2L559.1,218.6L599.8,214.6L639.1,158.6L679.8,163.2L719.2,173.2L759.9,179.1L800.6,181.8L839.9,189.7L880.6,192.9L920.0,193.8" fill="none" stroke="#2ca02c" stroke-width="1" stroke-dasharray="4,3" clip-path="url(#bc)"/>
+<path d="M80.0,215.9L120.7,273.0L160.1,230.2L200.8,212.0L240.1,212.9L280.8,215.8L321.5,205.4L360.9,213.3L401.6,218.8L440.9,217.0L481.6,222.0L522.3,225.2L559.1,231.4L599.8,235.4L639.1,171.0L679.8,178.4L719.2,187.2L759.9,193.3L800.6,198.7L839.9,206.4L880.6,211.1L920.0,213.1" fill="none" stroke="#2ca02c" stroke-width="2" clip-path="url(#bc)"/>
+<rect x="928" y="49" width="14" height="10" fill="rgba(31,119,180,0.2)"/>
+<line x1="928" y1="54" x2="942" y2="54" stroke="#1f77b4" stroke-width="2"/><text x="945" y="54" font-size="9" dominant-baseline="middle">Daily r* (med/mean/IQR)</text>
+<rect x="928" y="71" width="14" height="10" fill="rgba(255,127,14,0.2)"/>
+<line x1="928" y1="76" x2="942" y2="76" stroke="#ff7f0e" stroke-width="2"/><text x="945" y="76" font-size="9" dominant-baseline="middle">Daily Mkt (med/mean/IQR)</text>
+<rect x="928" y="93" width="14" height="10" fill="rgba(44,160,44,0.2)"/>
+<line x1="928" y1="98" x2="942" y2="98" stroke="#2ca02c" stroke-width="2"/><text x="945" y="98" font-size="9" dominant-baseline="middle">Daily Prx (med/mean/IQR)</text>
+<text x="500" y="417" font-size="10" text-anchor="middle">AS-OF date</text>
+</svg>
